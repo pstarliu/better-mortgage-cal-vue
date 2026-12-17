@@ -14,7 +14,7 @@
     "@babel/core": "^7.5.5",
     "@sentry/browser": "^7.119.1",
     "bootstrap-vue": "^2.0.0-rc.27",
-    "firebase": "^10.9.0",
+    "firebase": "^13.5.1",
     "gh-pages": "^2.1.1",
     "jquery": "^3.5.0",
     "vue": "^2.6.10",
