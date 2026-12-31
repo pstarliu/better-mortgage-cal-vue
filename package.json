@@ -2,6 +2,9 @@
   "name": "better-mortgage-cal-vue",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=24.12.0"
+  },
   "homepage": "https://pstarliu.github.io/better-mortgage-cal-vue/",
   "scripts": {
     "serve": "vue-cli-service serve",
