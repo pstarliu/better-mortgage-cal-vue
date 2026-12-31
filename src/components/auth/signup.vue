@@ -70,6 +70,7 @@
 
 <script>
   export default {
+    name: 'SignUpPage',
     data () {
       return {
         email: '',
