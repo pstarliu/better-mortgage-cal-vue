@@ -55,6 +55,7 @@
   import firebase from 'firebase/compat/app';
  
 export default {
+  name: 'SiteHeader',
   data() {
     return {
       isAuthorized: false,
