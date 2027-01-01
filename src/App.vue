@@ -11,17 +11,11 @@
 
 <script>
 import Header from './components/Header.vue'
-import Home from './components/Home.vue'
-import About from './components/About.vue'
-import Calculate from './components/Calculate.vue'
 
 export default {
   name: 'app',
   components: {
-    appHeader: Header,
-    Home,
-    Calculate,
-    About
+    appHeader: Header
   }
 }
 </script>
