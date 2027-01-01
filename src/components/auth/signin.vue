@@ -26,6 +26,7 @@
 
 <script>
   export default {
+    name: 'SignInPage',
     data () {
       return {
         email: '',

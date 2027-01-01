@@ -7,7 +7,8 @@ import VueRouter from 'vue-router';
 import BootstrapVue from 'bootstrap-vue'
 import 'bootstrap/dist/css/bootstrap.css'
 import 'bootstrap-vue/dist/bootstrap-vue.css'
-import firebase from 'firebase'
+import firebase from 'firebase/compat/app'
+import 'firebase/compat/auth'
 import * as Sentry from '@sentry/browser'
 
 Vue.use(VueRouter);
